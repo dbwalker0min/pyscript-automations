@@ -1,0 +1,10 @@
+{
+  "buttons": [
+    {
+      "name": "Update Stubs",
+      "task": "Update Stubs",
+      "icon": "$(sync)",
+      "tooltip": "Copy stub files from Home Assistant"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "VsCodeTaskButtons.showCounter": true,
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "$(sync) Update Stubs",
+      "task": "Update Stubs",
+      "tooltip": "Copy stub files from Home Assistant"
+    }
+  ],
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/modules"
+  ],
+  "python.analysis.typeCheckingMode": "basic"
+}
